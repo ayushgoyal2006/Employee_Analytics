@@ -120,7 +120,7 @@ npm run dev    # development (nodemon)
 npm start      # production
 ```
 
-Backend runs on: http://localhost:5000
+Backend runs on: https://employee-analytics-2.onrender.com
 
 ---
 
@@ -140,7 +140,7 @@ cp .env.example .env
 Edit `.env`:
 
 ```
-REACT_APP_API_URL=http://localhost:5000/api
+REACT_APP_API_URL=https://employee-analytics-2.onrender.com/api
 ```
 
 Start the frontend:
